@@ -1,0 +1,121 @@
+{
+  "users": [
+    {
+      "_id": "6sutpjoo2",
+      "createdAt": "2026-06-24T01:55:53.450Z",
+      "updatedAt": "2026-06-24T01:55:53.452Z",
+      "username": "Admin Tech Store",
+      "email": "admin@techstore.com",
+      "password": "$2a$10$fRMH7/1kuyJ.QRAA691wF.7v49VLqezP7u4OyoAvglpNWTuyyveaK",
+      "role": "admin",
+      "contactDetails": "+91 98765 43210",
+      "profilePicture": "https://api.dicebear.com/7.x/adventurer/svg?seed=admin",
+      "address": "Tech Store Campus, Kozhikode, Kerala"
+    },
+    {
+      "_id": "60q92c7ju",
+      "createdAt": "2026-06-24T01:55:53.453Z",
+      "updatedAt": "2026-06-24T01:55:53.453Z",
+      "username": "Alen E-Commerce",
+      "email": "alen@techstore.com",
+      "password": "$2a$10$fRMH7/1kuyJ.QRAA691wF.k38MOhHfPuC1deyrzEzu5BC2h/6KIzi",
+      "role": "client",
+      "contactDetails": "+91 99999 88888",
+      "profilePicture": "https://api.dicebear.com/7.x/adventurer/svg?seed=alen",
+      "address": "Kozhikode Town, Kerala"
+    }
+  ],
+  "products": [
+    {
+      "_id": "yby27cgcc",
+      "createdAt": "2026-06-24T01:55:53.454Z",
+      "updatedAt": "2026-06-24T01:55:53.454Z",
+      "title": "iPhone 15 Pro Max",
+      "description": "Experience titanium design, 5x Telephoto camera, and the industry-leading A17 Pro chip. Fully unlocked.",
+      "price": 1399.99,
+      "category": "Electronics",
+      "location": "Kozhikode",
+      "sellerId": "6sutpjoo2",
+      "sellerName": "Admin Tech Store",
+      "images": [
+        "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "_id": "q47pth47x",
+      "createdAt": "2026-06-24T01:55:53.454Z",
+      "updatedAt": "2026-06-24T01:55:53.454Z",
+      "title": "Sony WH-1000XM5 Wireless Headphones",
+      "description": "Industry leading noise canceling headphones with dual processors, 8 microphones, and crystal clear call quality.",
+      "price": 349.99,
+      "category": "Electronics",
+      "location": "Kochi",
+      "sellerId": "6sutpjoo2",
+      "sellerName": "Admin Tech Store",
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "_id": "k0mvbqhiq",
+      "createdAt": "2026-06-24T01:55:53.454Z",
+      "updatedAt": "2026-06-24T01:55:53.454Z",
+      "title": "Ergonomic Mesh Office Chair",
+      "description": "High back office chair with adjustable lumbar support, 3D armrests, and dynamic reclining functionality.",
+      "price": 249.5,
+      "category": "Furniture",
+      "location": "Kozhikode",
+      "sellerId": "6sutpjoo2",
+      "sellerName": "Admin Tech Store",
+      "images": [
+        "https://images.unsplash.com/photo-1505797149-43b0069ec26b?w=800&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "_id": "aw3mfurr7",
+      "createdAt": "2026-06-24T01:55:53.454Z",
+      "updatedAt": "2026-06-24T01:55:53.454Z",
+      "title": "Mechanical Keychron K2 Keyboard",
+      "description": "Compact 75% layout wireless keyboard with Gateron brown switches and beautiful RGB aluminum frames.",
+      "price": 89.99,
+      "category": "Electronics",
+      "location": "Trivandrum",
+      "sellerId": "60q92c7ju",
+      "sellerName": "Siju E-Commerce",
+      "images": [
+        "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=800&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "_id": "eq1wbs0q4",
+      "createdAt": "2026-06-24T01:55:53.455Z",
+      "updatedAt": "2026-06-24T01:55:53.455Z",
+      "title": "Premium Espresso & Coffee Machine",
+      "description": "Brew professional grade espresso, cappuccinos, and lattes at home with integrated milk steam frother.",
+      "price": 199.99,
+      "category": "Home & Kitchen",
+      "location": "Kozhikode",
+      "sellerId": "60q92c7ju",
+      "sellerName": "Siju E-Commerce",
+      "images": [
+        "https://images.unsplash.com/photo-1517256064527-09c53b2d0bc6?w=800&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "_id": "45jq8qdiy",
+      "createdAt": "2026-06-24T01:55:53.455Z",
+      "updatedAt": "2026-06-24T01:55:53.455Z",
+      "title": "Waterproof Canvas Travel Backpack",
+      "description": "Heavy duty laptop compartment backpack with leather buckles, expandable side pockets, and USB charging port.",
+      "price": 65,
+      "category": "Accessories",
+      "location": "Bangalore",
+      "sellerId": "60q92c7ju",
+      "sellerName": "Siju E-Commerce",
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&auto=format&fit=crop&q=80"
+      ]
+    }
+  ],
+  "orders": []
+}
